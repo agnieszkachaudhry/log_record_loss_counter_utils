@@ -1,6 +1,6 @@
 [project]
 name = "log-record-loss-counter-utils"
-version = "0.1.2"
+version = "0.1.3"
 description = "Logging handler wrapper that tracks and periodically reports records dropped due to errors."
 requires-python = ">=3.10"
 dependencies = []
